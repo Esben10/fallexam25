@@ -1,0 +1,45 @@
+
+###henterAlle
+GET http://localhost:7777/api/candidates
+
+
+###
+GET http://localhost:7777/api/candidates/4
+
+
+###
+POST http://localhost:7777/api/candidates
+Content-Type: application/json
+
+{
+  "name": "Jørgen Larsen",
+  "phone": "12345678",
+  "educationBackground": "Bachelor in CS"
+}
+
+
+###
+PUT http://localhost:7777/api/candidates/1
+Content-Type: application/json
+
+{
+  "name": "Jørgen Updated",
+  "phone": "87654321",
+  "educationBackground": "Master in CS"
+}
+
+###
+DELETE http://localhost:7777/api/candidates/4
+
+
+###
+GET http://localhost:7777/api/candidates?category=PROG_LANG
+
+
+###
+GET http://localhost:7777/api/reports/candidates/top-by-popularity
+
+
+
+
+

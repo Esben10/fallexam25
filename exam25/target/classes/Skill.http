@@ -1,0 +1,33 @@
+
+###
+GET http://localhost:7777/api/skills
+Accept: application/json
+
+
+###
+GET http://localhost:7777/api/skills/1
+Accept: application/json
+
+
+###
+POST http://localhost:7777/api/skills
+Content-Type: application/json
+
+{
+  "name": "Java",
+  "description": "Java Programming Language",
+  "category": "PROG_LANG"
+}
+
+
+###
+PUT http://localhost:7777/api/skills/1
+Content-Type: application/json
+
+{
+  "name": "Java Updated",
+  "description": "Updated Java description",
+  "category": "PROG_LANG"
+}
+
+
